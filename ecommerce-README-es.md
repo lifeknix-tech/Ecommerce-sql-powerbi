@@ -13,7 +13,8 @@ Analizar la actividad de clientes, la rentabilidad por producto y el desempeño 
 Las 7 consultas de negocio están documentadas en [`queries.sql`](queries.sql), cubriendo ingresos netos, ganancia neta por producto, desempeño por región, crecimiento mensual con CTE y `LAG()`, y detección de clientes registrados sin compras (como Elena Vance y Marco Polo).
 
 ## Dashboard
-![Dashboard Ejecutivo E-Commerce](images/dashboard.png)
+<img width="1327" height="741" alt="dashboard" src="https://github.com/user-attachments/assets/36398584-2e78-4c58-bd51-18157a13c9de" />
+
 
 ## Hallazgos Clave
 - **Ingresos Netos (Net Revenue):** 52.12K
